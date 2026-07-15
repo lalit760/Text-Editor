@@ -1,0 +1,121 @@
+/*  star tag(*) selects everything*/
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Elms Sans", sans-serif;
+}
+
+body{
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+
+    .container{
+        max-width: 991px;
+        /* height: 100%; */
+        width: 100%;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+        .toolbar{
+            padding: 20px;
+            background: white;
+            border-bottom: 1px solid white;
+
+            .head{
+                display: flex;
+                gap: 12px;
+                margin-bottom: 20px;
+                flex-wrap: wrap;
+
+                #fileName{
+                    max-width: 120px;
+                    padding: 8px 12px;
+                    border-radius: 8px;
+                    border: 1px solid #e0e0e0;
+                    outline: none;
+                    font-size: 14px;
+                    transition: border-color 0.2s ease;
+                }
+
+                select{
+                    background: #ffff;
+                    border: 1px solid #e0e0e0;
+                    border-radius: 8px;
+                    outline: none;
+                    cursor: pointer;
+                    padding: 8px 12px;
+                    font-size: 14px;
+                    transition: all 0.2s ease;
+                }
+
+                .color{
+                    background: #ffff;
+                    border: 1px solid #e0e0e0;
+                    outline: none;
+                    border-radius: 8px;
+                    cursor: pointer;
+                    display: flex;
+                    align-items: center;
+                    grid-gap: 8px;
+                    padding: 0 12px;
+                    transition: all 0.2s ease;
+
+                    span{
+                        font-size: 14px;
+                        color: #333;
+                    }
+                    input{
+                        border: none;
+                        padding: 0;
+                        width: 28px;
+                        height: 28px;
+                        background: #fff;
+                        cursor: pointer;
+                        border-radius: 4px;
+                    }
+                }
+            }
+
+            .btn-toolbar{
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 8px;
+
+                button{
+                    background: #fff;
+                    border: 1px solid #e0e0e0;
+                    border-radius: 8px;
+                    cursor: pointer;
+                    width: 40px;
+                    height: 40px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 18px;
+                    color: #333;
+                    transition: all 0.2s ease;
+                }
+
+            }
+        }
+
+        #content{
+            padding: 24px;
+            outline: none;
+            max-height: 60vh;
+            height: 60vh;
+            overflow: auto; /* whenever you exceed the current height it will scroll */
+            line-height: 1.6;
+            font-size: 16px;
+            color: #333;
+        }
+    }
+}
