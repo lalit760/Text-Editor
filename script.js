@@ -46,8 +46,5 @@ const handleFileExport = (value) => {
         html2pdf(content).save(fileName.value);
     }
 
-    if(value == 'txt'){
-        
-    }
 }
 
